@@ -42,7 +42,7 @@
     "institution": "IIT Kharagpur",
     "period": "Apr 2026 - Present",
     "researchArea": "Guidance, Navigation & Control",
-    "description": "Research involving optimized missile path planning and impact angle guidance. Work covers trajectory optimization and terminal guidance law design for improved impact accuracy, using numerical methods and simulation to evaluate guidance performance under various engagement scenarios. Mainly working on more optimized impact angle and impact time control from 2D to 3D environment on the basis of 2 stage PNN guidance, Archimedean Spiral.",
+    "description": "Research involving optimized missile path planning and impact angle guidance. Work covers trajectory optimization and terminal guidance law design for improved impact accuracy, using numerical methods and simulation to evaluate guidance performance under various engagement scenarios. Mainly working on more optimized impact angle and impact time control from 2D to 3D environment on the basis of 2 stage PNG guidance, Archimedean Spiral.",
     "contributions": [],
     "tools": [
       "MATLAB",
