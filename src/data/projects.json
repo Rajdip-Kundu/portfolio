@@ -1,10 +1,10 @@
 [
   {
     "id": "morphing-wing",
-    "title": "Morphing Wing using Auxetic Metamaterials",
+    "title": "Morphing Wing using Auxetic Metamaterials under Prof. Sandeep Saha",
     "subtitle": "IIT Kharagpur Platinum Jubilee Innovation Challenge",
     "period": "May 2026 - Present",
-    "category": "Metamaterials Research",
+    "category": "Biomorphing Wing, Aerospace Department",
     "description": "Designed and simulated a bio-inspired morphing wing using an auxetic lattice core for the Platinum Jubilee Innovation Competition winning a research grant of 2 lakh INR.\nModeled continuous camber deformation to replace conventional hinged flaps and slats, targeting lower drag and improved flight efficiency across mission phases. The manufacturing and the wind tunnel testing are scheduled in the coming parts with the projects reaching for a potential patent filing by the end of 2027.",
     "contributions": [
       "Structural modeling of the wing and static structural test",
