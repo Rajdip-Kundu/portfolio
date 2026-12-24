@@ -19,6 +19,11 @@ import Footer          from './sections/Footer'
 // Lazy-load the heavy 3D scene
 const RocketScene = lazy(() => import('./3d/RocketScene'))
 
+// Dev-only local Portfolio Manager (completely stripped from production builds!)
+const PortfolioAdmin = import.meta.env.DEV
+  ? lazy(() => import('./admin/PortfolioAdmin'))
+  : null
+
 /* ─── Error Boundary for Three.js / WebGL errors ────────── */
 class RocketErrorBoundary extends Component {
   constructor(props) { super(props); this.state = { crashed: false } }
@@ -111,6 +116,28 @@ export default function App() {
   const [navVisible, setNavVisible]         = useState(false)
   const [smokeOpacity, setSmokeOpacity]     = useState(0)
   const [portfolioVisible, setPortfolioVisible] = useState(false)
+  const [adminOpen, setAdminOpen] = useState(
+    import.meta.env.DEV && typeof window !== 'undefined' && window.location.hash === '#admin'
+  )
+
+  useEffect(() => {
+    if (!import.meta.env.DEV) return
+    const onHash = () => setAdminOpen(window.location.hash === '#admin')
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  const openAdmin = useCallback(() => {
+    window.location.hash = 'admin'
+    setAdminOpen(true)
+  }, [])
+
+  const closeAdmin = useCallback(() => {
+    if (window.location.hash === '#admin') {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search)
+    }
+    setAdminOpen(false)
+  }, [])
 
   const handleSequenceComplete = useCallback((progress) => {
     setRevealProgress(progress)
@@ -149,7 +176,33 @@ export default function App() {
     return () => clearTimeout(timeout)
   }, [])
 
-  if (prefersReduced) return <ReducedMotionPortfolio />
+  if (prefersReduced) {
+    return (
+      <>
+        <ReducedMotionPortfolio />
+        {import.meta.env.DEV && PortfolioAdmin && (
+          <>
+            {!adminOpen && (
+              <button
+                type="button"
+                onClick={openAdmin}
+                className="fixed bottom-5 right-5 z-[900] flex items-center gap-2 px-3.5 py-2 rounded-full border border-[#38bdf8]/40 bg-[#0d1117]/95 text-[#38bdf8] text-xs font-mono shadow-[0_8px_30px_rgba(0,0,0,0.6)] hover:bg-[rgba(56,189,248,0.14)] transition-colors backdrop-blur-md"
+                title="Open local Portfolio Studio (dev only)"
+              >
+                <span aria-hidden="true">⚙</span>
+                <span>Manage Portfolio</span>
+              </button>
+            )}
+            {adminOpen && (
+              <Suspense fallback={<LoadingSplash />}>
+                <PortfolioAdmin onClose={closeAdmin} />
+              </Suspense>
+            )}
+          </>
+        )}
+      </>
+    )
+  }
 
   return (
     <>
@@ -207,6 +260,28 @@ export default function App() {
           <PortfolioSections />
         </div>
       </main>
+
+      {/* Dev-only floating Portfolio Studio button & overlay (stripped in production!) */}
+      {import.meta.env.DEV && PortfolioAdmin && (
+        <>
+          {!adminOpen && (
+            <button
+              type="button"
+              onClick={openAdmin}
+              className="fixed bottom-5 right-5 z-[900] flex items-center gap-2 px-3.5 py-2 rounded-full border border-[#38bdf8]/40 bg-[#0d1117]/95 text-[#38bdf8] text-xs font-mono shadow-[0_8px_30px_rgba(0,0,0,0.6)] hover:bg-[rgba(56,189,248,0.14)] transition-colors backdrop-blur-md"
+              title="Open local Portfolio Studio (dev only)"
+            >
+              <span aria-hidden="true">⚙</span>
+              <span>Manage Portfolio</span>
+            </button>
+          )}
+          {adminOpen && (
+            <Suspense fallback={<LoadingSplash />}>
+              <PortfolioAdmin onClose={closeAdmin} />
+            </Suspense>
+          )}
+        </>
+      )}
     </>
   )
 }

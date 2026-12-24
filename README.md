@@ -56,11 +56,11 @@ The current CV identifies:
 - **Name:** Rajdip Kundu
 - **Institute:** Indian Institute of Technology Kharagpur
 - **Degree:** B.Tech, Aerospace Engineering
-- **CGPA:** 9.73
+- **CGPA:** 9.7
 
 ### Education
 
-- B.Tech, Aerospace Engineering — IIT Kharagpur — 9.73 CGPA
+- B.Tech, Aerospace Engineering — IIT Kharagpur — 9.7 CGPA
 - Class XII — Calcutta Airport English High School, Kolkata — 88.8%
 - Class X — Calcutta Airport English High School, Kolkata — 96.28%
 
@@ -295,7 +295,7 @@ Current entries:
 
 Indian Institute of Technology Kharagpur
 
-CGPA: 9.73
+CGPA: 9.7
 
 ### Class XII
 

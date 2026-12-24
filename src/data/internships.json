@@ -1,0 +1,73 @@
+[
+  {
+    "id": "atul-jain",
+    "title": "Research Internship",
+    "supervisor": "Prof. Atul Jain",
+    "department": "Department of Mechanical Engineering",
+    "institution": "IIT Kharagpur",
+    "period": "Jan 2026 - Present",
+    "researchArea": "Additive Manufacturing & Structural Engineering",
+    "description": "Research involving Indian traditional Madhubani art inspired infill material for improved mechanical attributes of auxetic structures using 3D-printing software and finite element analysis (ANSYS). Project funded by ISRO for deployable boom, the study explores how culturally-inspired infill geometries can enhance the compressive and tensile properties of auxetic metamaterials. ",
+    "contributions": [],
+    "tools": [
+      "ANSYS",
+      "SolidWorks",
+      "Onshape",
+      "Python",
+      "FEA",
+      "Abaqus"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "/images/internships/atul-jain/research-main.jpg",
+        "caption": "Research overview"
+      }
+    ],
+    "tags": [
+      "Auxetic Structures",
+      "3D Printing",
+      "FEA",
+      "Madhubani Art",
+      "ANSYS",
+      "ISRO"
+    ],
+    "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7514294157192953856/"
+  },
+  {
+    "id": "sikha-hota",
+    "title": "Research Internship",
+    "supervisor": "Prof. Sikha Hota",
+    "department": "Department of Aerospace Engineering",
+    "institution": "IIT Kharagpur",
+    "period": "Apr 2026 - Present",
+    "researchArea": "Guidance, Navigation & Control",
+    "description": "Research involving optimized missile path planning and impact angle guidance. Work covers trajectory optimization and terminal guidance law design for improved impact accuracy, using numerical methods and simulation to evaluate guidance performance under various engagement scenarios. Mainly working on more optimized impact angle and impact time control from 2D to 3D environment on the basis of 2 stage PNN guidance, Archimedean Spiral.",
+    "contributions": [],
+    "tools": [
+      "MATLAB",
+      "Python",
+      "Simulink"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "/images/internships/sikha-hota/research-main.jpg",
+        "caption": "Trajectory & guidance research"
+      },
+      {
+        "type": "image",
+        "src": "/images/internships/sikha-hota/screenshot-2026-12-24-202421.png",
+        "caption": "Screenshot 2026 12 24 202421",
+        "poster": ""
+      }
+    ],
+    "tags": [
+      "Missile Guidance",
+      "Path Planning",
+      "Trajectory Optimization",
+      "MATLAB"
+    ],
+    "link": null
+  }
+]

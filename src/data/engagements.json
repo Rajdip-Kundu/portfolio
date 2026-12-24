@@ -1,0 +1,49 @@
+[
+  {
+    "id": "dbf-main",
+    "title": "AIAA Design/Build/Fly",
+    "role": "Technical Member",
+    "period": "June 2026 — Present",
+    "description": "Representing IIT Kharagpur at the AIAA Design/Build/Fly competition. Individually working under propulsion subsystem on building of Thrust Stand for different kind of motor and propeller testing from scratch. The thrust stand helps us to validate the Qprop result and also allow us to check for dynamic thrust in the Wind tunnel testing and help us to select the best motor-propeller-battery combination to maximize scoring.",
+    "image": "/images/engagements/dbf-main.png",
+    "tags": [
+      "AIAA DBF",
+      "Fixed-Wing",
+      "ANSYS",
+      "Propulsion",
+      "Thrust Stand",
+      "Qprop"
+    ]
+  },
+  {
+    "id": "proboticist-main",
+    "title": "Proboticist",
+    "role": "Suspension Team Member",
+    "period": "May 2026 — Present",
+    "description": "Active member contributing to robotics design and autonomous systems development. Applied mechanical and aerospace engineering principles to physical hardware, integrating structural integrity. My main focus is coming up with the most optimized suspension mechanism for our rocker-bogey rover for the International Rover Challenge.",
+    "image": "/images/engagements/proboticist-main.png",
+    "tags": [
+      "Robotics",
+      "Hardware",
+      "Control Systems",
+      "ROS",
+      "Solidworks",
+      "Ansys",
+      "Differential and Suspension"
+    ]
+  },
+  {
+    "id": "ncc-air-wing",
+    "title": "NCC Air Wing",
+    "role": "Senior Division Cadet · Leading Flight Cadet",
+    "period": "2025 — Present",
+    "description": "Senior Division Cadet and Leading Flight Cadet in the National Cadet Corps (NCC) Air Wing. The NCC Air Wing develops discipline, leadership, and foundational knowledge of aviation and aerospace operations among students pursuing careers in the field.",
+    "image": "/images/engagements/ncc-logo.png",
+    "tags": [
+      "NCC",
+      "Air Wing",
+      "Leadership",
+      "Aviation"
+    ]
+  }
+]

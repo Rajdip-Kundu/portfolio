@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "admin": "vite --open /portfolio/#admin",
     "build": "vite build",
     "preview": "vite preview"
   },

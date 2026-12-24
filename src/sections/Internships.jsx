@@ -5,20 +5,23 @@ import { internships } from '../content/internships'
 
 export default function Internships() {
   const cardRefs = useRef([])
-  const [visible, setVisible] = useState(internships.map(() => false))
+  const [visible, setVisible] = useState({})
 
   useEffect(() => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (prefersReduced) { setVisible(internships.map(() => true)); return }
+    if (prefersReduced) {
+      const all = {}
+      internships.forEach((item) => { all[item.id] = true })
+      setVisible(all)
+      return
+    }
 
-    const observers = internships.map((_, i) => {
+    const observers = internships.map((item, i) => {
       const obs = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting) {
             setTimeout(() => {
-              setVisible(prev => {
-                const next = [...prev]; next[i] = true; return next
-              })
+              setVisible(prev => ({ ...prev, [item.id]: true }))
             }, i * 180)
             obs.disconnect()
           }
@@ -52,8 +55,8 @@ export default function Internships() {
             ref={el => (cardRefs.current[i] = el)}
             style={{
               transition: 'opacity 0.7s ease, transform 0.7s ease',
-              opacity: visible[i] ? 1 : 0,
-              transform: visible[i]
+              opacity: visible[internship.id] ? 1 : 0,
+              transform: visible[internship.id]
                 ? 'translateX(0)'
                 : i % 2 === 0 ? 'translateX(-40px)' : 'translateX(40px)',
             }}

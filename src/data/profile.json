@@ -1,0 +1,22 @@
+{
+  "name": "Rajdip Kundu",
+  "initials": "RK",
+  "roleLabel": "Aerospace Engineer",
+  "title": "Aerospace Engineering Student",
+  "institution": "Indian Institute of Technology Kharagpur",
+  "institutionShort": "IIT Kharagpur",
+  "degree": "B.Tech, Aerospace Engineering",
+  "degreeShort": "B.Tech Aerospace",
+  "focus": "Research & Design",
+  "cgpa": "9.7",
+  "tagline": "Aerospace · Research · Aircraft · Simulation",
+  "keywords": "Research · Aircraft · Simulation · GNC",
+  "about": "I am an Aerospace Engineering student at IIT Kharagpur with a CGPA of 9.7, driven by a deep interest in flight mechanics, structural analysis, and autonomous systems. My research spans additive manufacturing of auxetic structures, missile path planning and impact-angle guidance, and hands-on aircraft design — from control-line models to RC aircraft capable of payload deployment. I approach every engineering challenge with a commitment to precision, simulation, and real-world validation.",
+  "footerNote": "Aerospace Engineering student at IIT Kharagpur. Open to research collaborations, internships, and technical discussions.",
+  "profileImage": "/images/profile/profile-main.jpg",
+  "linkedin": "https://www.linkedin.com/in/rajdip-kundu-60b728392",
+  "phone": "+91-6292030794",
+  "email": "rajdipkundu2038@gmail.com",
+  "github": "https://github.com/Rajdip-Kundu",
+  "resume": null
+}

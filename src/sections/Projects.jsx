@@ -46,7 +46,7 @@ export default function Projects() {
       {/* Horizontal scroll */}
       <div
         ref={scrollRef}
-        className="h-scroll-container px-6 max-w-7xl mx-auto"
+        className="h-scroll-container items-start px-6 max-w-7xl mx-auto"
         role="list"
         aria-label="Project cards"
       >

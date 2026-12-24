@@ -18,7 +18,7 @@ export default function Hero({ revealProgress }) {
         transform: `translateY(${translateY}px)`,
         transition: 'opacity 0.1s, transform 0.1s',
       }}
-      aria-label="Hero — Rajdip Kundu introduction"
+      aria-label={`Hero — ${profile.name} introduction`}
     >
       {/* Radial glow background */}
       <div
@@ -39,8 +39,8 @@ export default function Hero({ revealProgress }) {
           style={{ borderColor: 'rgba(56,189,248,0.4)', boxShadow: '0 0 40px rgba(56,189,248,0.2)' }}
         >
           <ImageWithFallback
-            src="/images/profile/profile-main.jpg"
-            alt="Rajdip Kundu — profile photograph"
+            src={profile.profileImage || '/images/profile/profile-main.jpg'}
+            alt={`${profile.name} — profile photograph`}
             label="profile-main.jpg"
             folder="images/profile/"
             className="w-full h-full"
@@ -52,21 +52,21 @@ export default function Hero({ revealProgress }) {
 
       {/* Name */}
       <div className="mb-2">
-        <span className="section-label text-[11px]">Aerospace Engineer</span>
+        <span className="section-label text-[11px]">{profile.roleLabel || 'Aerospace Engineer'}</span>
       </div>
       <h1 className="font-heading font-bold text-4xl sm:text-6xl md:text-7xl text-[#f0f4f8] mb-4 glow-text">
-        Rajdip Kundu
+        {profile.name}
       </h1>
 
       {/* Tagline */}
       <p className="font-mono text-[#94a3b8] text-sm sm:text-base max-w-xl mb-3">
-        B.Tech Aerospace Engineering · IIT Kharagpur · CGPA{' '}
-        <span className="text-[#38bdf8] font-semibold">9.73</span>
+        {profile.degreeShort || profile.degree} · {profile.institutionShort || profile.institution} · CGPA{' '}
+        <span className="text-[#38bdf8] font-semibold">{profile.cgpa}</span>
       </p>
 
       {/* Keywords */}
       <p className="text-[#4b6380] text-xs font-mono tracking-widest uppercase mb-10">
-        Research · Aircraft · Simulation · GNC
+        {profile.keywords || profile.tagline}
       </p>
 
       {/* CTA buttons */}
@@ -77,14 +77,26 @@ export default function Hero({ revealProgress }) {
         >
           View Portfolio
         </button>
-        <a
-          href="https://www.linkedin.com/in/rajdip-kundu-60b728392"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="px-7 py-3 rounded-xl font-body font-medium text-sm text-[#38bdf8] border border-[#38bdf8] hover:bg-[rgba(56,189,248,0.08)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38bdf8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#080c14]"
-        >
-          LinkedIn ↗
-        </a>
+        {profile.linkedin && (
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-7 py-3 rounded-xl font-body font-medium text-sm text-[#38bdf8] border border-[#38bdf8] hover:bg-[rgba(56,189,248,0.08)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38bdf8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#080c14]"
+          >
+            LinkedIn ↗
+          </a>
+        )}
+        {profile.resume && (
+          <a
+            href={profile.resume}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-7 py-3 rounded-xl font-body font-medium text-sm text-[#f0f4f8] border border-[#1e2d3d] hover:border-[#38bdf8] hover:text-[#38bdf8] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38bdf8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#080c14]"
+          >
+            Resume ↗
+          </a>
+        )}
       </div>
 
       {/* Scroll indicator */}

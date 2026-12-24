@@ -21,9 +21,8 @@ export default function Certifications() {
           <div className="text-4xl mb-4 opacity-30">📄</div>
           <p className="text-[#4b6380] font-mono text-sm mb-2">No certifications added yet.</p>
           <p className="text-[#4b6380] text-xs max-w-sm mx-auto">
-            To add certifications, open{' '}
-            <code className="text-[#38bdf8]">src/content/certifications.js</code>{' '}
-            and uncomment the example entry.
+            To add certifications, run <code className="text-[#38bdf8]">npm run admin</code> or edit{' '}
+            <code className="text-[#38bdf8]">src/data/certifications.json</code>.
           </p>
         </div>
       ) : (

@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { profile } from '../content/profile'
 
 const NAV_ITEMS = [
   { id: 'about',         label: 'About' },
@@ -74,7 +75,7 @@ export default function Navigation({ visible }) {
           className="font-heading font-bold text-sm text-[#38bdf8] tracking-widest uppercase hover:opacity-80 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38bdf8]"
           aria-label="Scroll to top"
         >
-          RK
+          {profile.initials || 'RK'}
         </button>
 
         {/* Desktop nav */}
